@@ -1,1 +1,2 @@
-# Word-flow
+# WordFlow
+Open index.html in a regular browser, or host it on a static HTTPS site. For Streamlit, run `pip install -r requirements.txt` then `streamlit run app.py`. Deploy the folder to a GitHub repository and select app.py in Streamlit Community Cloud. Browser storage inside the Streamlit iframe may be restricted; export backups. No Supabase or AI API is configured. The PDF extraction is provisional; source page numbers are included. Only 31 example headwords have authored examples. All other entries support meaning-based recall. Speech depends on browser voices. No cloud sync.
